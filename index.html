@@ -2,7 +2,46 @@
 
 <html>
 <head>
-<head>
+  <script type="text/javascript"
+src="https://www.gstatic.com/charts/loader.js"></script>
+</head>
+
+  <body>
+    <h2>Population of Three UK Cities in 2023 </h2>
+
+    <div id="chart1"></div>
+ <script type="text/javascript">
+
+google.charts.load('current', {
+    packages: ['corechart']
+});
+  
+google.charts.setOnLoadCallback(drawChart);
+
+function drawChart() {
+
+    var data = google.visualization.arrayToDataTable([
+        ['City', 'Population'],
+        ['London', 9648000],
+        ['Birmingham', 1153900],
+        ['Edinburgh', 554000]
+    ]);
+ var options = {
+    title: 'Population of Three UK Cities in 2023',
+    hAxis: { title: 'City' },
+    vAxis: { title: 'Population' },
+    colors: ['blue']
+};
+   var chart = new google.visualization.BarChart(
+        document.getElementById('chart1')
+    );
+
+    chart.draw(data, options);
+}
+
+</script>
+  </body>
+  
 <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
 <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
 <h2>Student URN: 7006416</h2>
