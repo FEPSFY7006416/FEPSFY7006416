@@ -120,7 +120,7 @@ Write your abstract here.
 <h3 id="Introduction">Introduction</h3>
 
 <p class="ex1">
-<pre>
+<pre id="Introduction_InText">
 
 Why Safe Drinking Water Matters.
   Access to safe drinking water is fundamental to human health, as contaminated water can act as a pathway for harmful microorganisms and chemical substances to enter the human body. Contaminated water transmits serveral diseases such as cholera, diarrhoea, dysentery, and typhoid.
@@ -140,11 +140,12 @@ Why Safe Drinking Water Matters.
 <hr>
 <h3 id="Analysis and discussion">Analysis and discussion</h3>
 <p class="ex1">
-<pre>
+<pre id="Analysis_InText">
 Write your analysis and discussion here.
 </pre>
 </p>
 
+<p id="wordcount"></p>
 
 <hr>
 <h3 id="References">References</h3>
@@ -210,9 +211,25 @@ async function verifyLastUpdatedTime() {
 
     alert("Last modified time has been successfully verified from GitHub API.");
 }
+  function countWords() {
+
+    var introduction = document.getElementById("Introduction_InText").innerText;
+
+    var analysis = document.getElementById("Analysis_InText").innerText;
+
+    var totalText = introduction + " " + analysis;
+
+    var words = totalText.trim().split(/\s+/);
+
+    document.getElementById("wordcount").innerText =
+        "Total Word Count: " + words.length;
+}
 
 // Initial load to display the time on page load
-window.onload = getLastUpdatedTime;
+window.onload = function() {
+    getLastUpdatedTime();
+    countWords();
+};
 </script>
 
   </body>
