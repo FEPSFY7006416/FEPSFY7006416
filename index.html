@@ -6,41 +6,6 @@
 src="https://www.gstatic.com/charts/loader.js"></script>
 </head>
 
-  <body>
-    <h2>Population of Three UK Cities in 2023 </h2>
-
-    <div id="chart1"></div>
- <script type="text/javascript">
-
-google.charts.load('current', {
-    packages: ['corechart']
-});
-  
-google.charts.setOnLoadCallback(drawChart);
-
-function drawChart() {
-
-    var data = google.visualization.arrayToDataTable([
-        ['City', 'Population'],
-        ['London', 9648000],
-        ['Birmingham', 1153900],
-        ['Edinburgh', 554000]
-    ]);
- var options = {
-    title: 'Population of Three UK Cities in 2023',
-    hAxis: { title: 'City' },
-    vAxis: { title: 'Population' },
-    colors: ['blue']
-};
-   var chart = new google.visualization.BarChart(
-        document.getElementById('chart1')
-    );
-
-    chart.draw(data, options);
-}
-
-</script>
-  </body>
   
 <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
 <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
@@ -169,6 +134,11 @@ disinfection. Therefore, physical contaminants must be reduced during the treatm
 Drinking water treatment involves several processes designed to remove contaminants and make water suitable for human consumption. The treatment methods used depend on the original quality of the water and the contaminants
 present. A conventional treatment system commonly includes coagulation, flocculation, sedimentation, filtration and disinfection (Centers for Disease Control and Prevention, 2026).
 </p>
+
+<h5>Figure 1: Average Removal of Water-Quality Indicators</h5>
+
+<div id="chart1" style="width: 100%; height: 400px;"></div>
+
 <h5>Coagulation and flocculation</h5>
 <p>
 Coagulation involves adding chemicals, known as coagulants, to water. These chemicals help small suspended particles come together rather than remaining dispersed throughout the water. During flocculation, the water is
@@ -307,7 +277,43 @@ window.onload = function() {
     countWords();
 };
 </script>
+<script type="text/javascript">
 
+google.charts.load('current', {
+    packages: ['corechart']
+});
+
+google.charts.setOnLoadCallback(drawChart);
+
+function drawChart() {
+
+    var data = google.visualization.arrayToDataTable([
+        ['Water-quality indicator', 'Average removal (%)'],
+        ['Turbidity', 81],
+        ['Colour', 87],
+        ['UV absorbance', 71],
+        ['DOC', 47]
+    ]);
+
+    var options = {
+        title: 'Average Removal of Water-Quality Indicators',
+        vAxis: {
+            title: 'Average removal (%)',
+            minValue: 0,
+            maxValue: 100
+        },
+        legend: { position: 'none' },
+        colors: ['#3366cc']
+    };
+
+    var chart = new google.visualization.ColumnChart(
+        document.getElementById('chart1')
+    );
+
+    chart.draw(data, options);
+}
+
+</script>
   </body>
 </html>
 
