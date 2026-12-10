@@ -8,12 +8,12 @@ src="https://www.gstatic.com/charts/loader.js"></script>
 
 /* Overall page */
 body {
-    background-color: #f4f6f9 !important;
-    margin: 0 !important;
+background-color: #ffffff !important;
+  margin: 0 !important;
     padding: 35px 20px !important;
     font-family: Arial, Helvetica, sans-serif;
-    color: #263445;
-    line-height: 1.8;
+color: #30343b;
+  line-height: 1.8;
 }
 
 /* Website header */
@@ -50,18 +50,18 @@ body {
 h1 {
     max-width: 1100px;
     margin: 15px auto;
-    color: #16365c;
-    font-size: 30px;
+color: #009FE3;
+  font-size: 30px;
 }
 
 h2 {
     max-width: 1100px;
     margin: 15px auto;
-    color: #24496e;
+        h2: #0077B8;
 }
 
 h3 {
-    color: #163f67;
+        h3: #0077B8;
     font-size: 25px;
     border-bottom: 2px solid #d5e1ec;
     padding-bottom: 8px;
@@ -69,14 +69,14 @@ h3 {
 }
 
 h4 {
-    color: #245b83;
+        h4: #009FE3;
     font-size: 19px;
     margin-top: 30px;
 }
 
 h5 {
-    color: #34749b;
-    font-size: 17px;
+    h5: #00A6C7;
+  font-size: 17px;
 }
 
 /* Main content spacing */
@@ -106,8 +106,8 @@ p.ex1 {
 hr {
     max-width: 1150px;
     border: 0;
-    border-top: 1px solid #d5dce5;
-    margin: 35px auto;
+border-top: 1px solid #DDEAF2;
+  margin: 35px auto;
 }
 
 /* Table of contents and tables */
@@ -129,18 +129,30 @@ td, th {
 }
 
 th {
-    background-color: #163f67;
-    color: white;
+background-color: #009FE3;
+  color: white;
 }
 
 tr:nth-child(even) {
-    background-color: #f0f4f8;
+background-color: #EAF6FC;
 }
 
 /* Links */
+
 a {
-    color: #1769aa;
+
+    color: #009FE3;
+
     text-decoration: none;
+
+}
+
+a:hover {
+
+    text-decoration: underline;
+
+    color: #006A9E;
+
 }
 
 a:hover {
@@ -176,16 +188,25 @@ li {
 }
 
 /* Verification button */
+
 button {
-    background-color: #163f67;
+
+    background-color: #009FE3;
+
     color: white;
+
     border: none;
+
     border-radius: 6px;
+
     cursor: pointer;
+
 }
 
 button:hover {
-    background-color: #245b83;
+
+    background-color: #0077B8;
+
 }
 
 /* Mobile compatibility */
@@ -588,7 +609,7 @@ function drawChart() {
             maxValue: 100
         },
         legend: { position: 'none' },
-        colors: ['#3366cc']
+colors: ['#009FE3']
     };
 
     var chart = new google.visualization.ColumnChart(
