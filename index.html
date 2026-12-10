@@ -9,12 +9,25 @@ src="https://www.gstatic.com/charts/loader.js"></script>
     
   /* GENERAL WEBSITE */
 body {
-    background-color: #ffffff !important;
-    color: #343a40;
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0 !important;
-    padding: 30px 25px !important;
-    line-height: 1.8;
+    body {
+background-color: #ffffff !important;
+color: #343a40;
+font-family: Arial, Helvetica, sans-serif;
+margin: 0 !important;
+padding: 30px 20px !important;
+line-height: 1.8;
+}
+
+.paper-introduction,
+.contents-container,
+body > hr,
+body > h3,
+#Analysis_InText,
+#References {
+max-width: 1050px;
+margin-left: auto !important;
+margin-right: auto !important;
+}
 }
 
 /* HEADER */
@@ -137,7 +150,7 @@ body {
     /* TABLE OF CONTENTS */
 
 .contents-container {
-    max-width: 1100px;
+    max-width: 850px;
     margin: 45px auto;
     padding: 35px 40px;
     background: #ffffff;
@@ -253,11 +266,19 @@ h2 {
 }
 
 h3 {
-    color: #0077B8 !important;
+    max-width: 1050px;
+
+    margin: 45px auto 25px auto;
+
+    color: #111111 !important;
+
     font-size: 25px;
-    border-bottom: 2px solid #009FE3;
+
+    font-weight: 700;
+
+    border-bottom: 2px solid #222222;
+
     padding-bottom: 12px;
-    margin-top: 45px;
 }
 
 h4 {
@@ -288,7 +309,10 @@ pre {
 }
 
 p.ex1 {
-    margin-left: 0;
+    max-width: 1050px;
+
+    margin: 0 auto 22px auto;
+
     padding: 0 20px;
 }
 
@@ -347,8 +371,14 @@ a:hover {
 
 /* REFERENCES */
 ol {
+    max-width: 1050px;
+
+    margin: 0 auto;
+
     line-height: 1.9;
+
     padding-left: 45px;
+
     padding-right: 20px;
 }
 
