@@ -219,6 +219,27 @@ margin-right: auto !important;
     font-size: 20px;
 }
 
+    .contents-subtopics {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px 20px 15px 55px;
+    background: #f8f8f8;
+    border-left: 3px solid #222222;
+}
+
+.contents-subtopics a {
+    color: #222222;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.contents-subtopics a:hover {
+    color: #009FE3;
+    text-decoration: underline;
+}
+
 @media screen and (max-width: 700px) {
     .contents-container {
         padding: 25px 18px;
@@ -575,10 +596,26 @@ button:hover {
         <span class="contents-arrow">→</span>
     </a>
     <a href="#Analysis and discussion" class="contents-item">
-        <span class="contents-number">03</span>
-        <span class="contents-name">Analysis & Discussion</span>
-        <span class="contents-arrow">→</span>
-    </a>
+
+    <span class="contents-number">03</span>
+
+    <span class="contents-name">Analysis & Discussion</span>
+
+    <span class="contents-arrow">→</span>
+
+</a>
+
+<div class="contents-subtopics">
+
+    <a href="#sources-contamination">3.1 Main Sources of Water Contamination</a>
+
+    <a href="#treatment-processes">3.2 Main Drinking Water Treatment Processes</a>
+
+    <a href="#water-monitoring">3.3 Water Quality Monitoring</a>
+
+    <a href="#chemical-engineers">3.4 The Role of Chemical Engineers in Drinking Water Quality Control</a>
+
+</div>
     <a href="#References" class="contents-item">
         <span class="contents-number">04</span>
         <span class="contents-name">References</span>
@@ -629,8 +666,8 @@ ensure drinking water meets safety standards, highlighting the role of chemical 
 <p class="ex1">
 <div id="Analysis_InText">
 
-<h4>1. Main Sources of Water Contamination</h4>
-<p>
+<h4 id="sources-contamination">3.1 Main Sources of Water Contamination</h4>
+  <p>
 Drinking water can become contaminated through biological, chemical and physical sources. Understanding these contaminants is important when selecting appropriate water treatment methods.
 </p>
 <p>
@@ -646,8 +683,8 @@ exceed recommended limits.
 Physical contaminants include suspended particles such as soil, sediment and organic matter. Although these particles may not always present a direct health risk, they can make water appear cloudy and interfere with 
 disinfection. Therefore, physical contaminants must be reduced during the treatment process <a href="#ref2">(World Health Organization, 2022)</a>.
 </p>
-<h4> 2. Main Drinking Water treatment Processes</h4>
-<p>
+<h4 id="treatment-processes">3.2 Main Drinking Water Treatment Processes</h4>
+  <p>
 Drinking water treatment involves several processes designed to remove contaminants and make water suitable for human consumption. The treatment methods used depend on the original quality of the water and the contaminants
 present. A conventional treatment system commonly includes coagulation, flocculation, sedimentation, filtration and disinfection <a href="#ref3">(Centers for Disease Control and Prevention, 2026)</a>.
 </p>
@@ -681,8 +718,8 @@ against microbial contamination as water travels through distribution pipes. The
 Research by <a href="#ref6">Lau, Monis and King (2024)</a> investigated the effectiveness of water treatment and disinfection processes against environmental strains of Escherichia coli. Their research highlights the importance of effective treatment processes in controlling microbial contamination.
 
 </p>
-<h4>Water Quality Monitoring</h4>
-<p> 
+<h4 id="water-monitoring">3.3 Water Quality Monitoring</h4>
+  <p> 
 Water quality monitoring is essential for checking that treatment processes are working effectively and that drinking water meets safety requirements. Water is tested at different stages of treatment and throughout the 
 distribution system to identify possible contamination and changes in water quality.
 </p>
@@ -699,8 +736,8 @@ In England, the Drinking Water Inspectorate oversees drinking water quality and 
 be taken to protect public health (Drinking Water Inspectorate, n.d.).
 </p>
 
-<h4>The Role of Chemical Engineers in Drinking Water Quality Control</h4>
-<p>
+<h4 id="chemical-engineers">3.4 The Role of Chemical Engineers in Drinking Water Quality Control</h4>
+  <p>
 Chemical engineers play an important role in designing, operating and improving drinking water treatment systems. Their work involves understanding how physical, chemical and biological processes can be used to remove 
 contaminants effectively.
 </p>
