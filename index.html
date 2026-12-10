@@ -380,7 +380,48 @@ a:hover {
     color: #005b89;
     text-decoration: underline;
 }
+/* WATER TREATMENT PROCESS DIAGRAM */
 
+.process-diagram {
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5edf2;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.process-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.process-step {
+    background: #183b56;
+    color: white;
+    padding: 18px 15px;
+    min-width: 125px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.process-arrow {
+    color: #009FE3;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.process-caption {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #687783;
+    font-style: italic;
+}
+    
 /* CHART */
 #chart1 {
     background: white;
@@ -692,7 +733,38 @@ present. A conventional treatment system commonly includes coagulation, floccula
 <h5>Figure 1: Average Removal of Water-Quality Indicators</h5>
 
 <div id="chart1" style="width: 100%; height: 400px;"></div>
+<div class="process-diagram">
 
+    <h5>Drinking Water Treatment Process</h5>
+
+    <div class="process-flow">
+
+        <div class="process-step">Coagulation</div>
+
+        <span class="process-arrow">→</span>
+
+        <div class="process-step">Flocculation</div>
+
+        <span class="process-arrow">→</span>
+
+        <div class="process-step">Sedimentation</div>
+
+        <span class="process-arrow">→</span>
+
+        <div class="process-step">Filtration</div>
+
+        <span class="process-arrow">→</span>
+
+        <div class="process-step">Disinfection</div>
+
+    </div>
+
+    <p class="process-caption">
+        Figure 2: Main stages of a conventional drinking water treatment process.
+    </p>
+
+</div>
+  
 <h5>Coagulation and flocculation</h5>
 <p>
 Coagulation involves adding chemicals, known as coagulants, to water. These chemicals help small suspended particles come together rather than remaining dispersed throughout the water. During flocculation, the water is
