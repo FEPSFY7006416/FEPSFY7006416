@@ -134,6 +134,88 @@ body {
     padding-top: 15px;
 
 }
+    /* TABLE OF CONTENTS */
+
+.contents-container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 35px 40px;
+    background: #ffffff;
+    border: 1px solid #e5edf2;
+    border-top: 4px solid #009FE3;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.contents-heading span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #009FE3;
+}
+
+.contents-heading h2 {
+    font-size: 27px;
+    color: #183b56 !important;
+    margin: 8px 0;
+}
+
+.contents-heading p {
+    font-size: 14px;
+    color: #687783;
+    margin-bottom: 25px;
+}
+
+.contents-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.contents-item {
+    display: flex;
+    align-items: center;
+    padding: 18px 20px;
+    background: #f5f8fa;
+    border: 1px solid #e5edf2;
+    color: #183b56;
+    transition: 0.2s ease;
+}
+
+.contents-item:hover {
+    background: #eaf6fc;
+    border-color: #009FE3;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.contents-number {
+    color: #009FE3;
+    font-weight: bold;
+    font-size: 14px;
+    margin-right: 18px;
+}
+
+.contents-name {
+    font-weight: bold;
+    font-size: 15px;
+    flex-grow: 1;
+}
+
+.contents-arrow {
+    color: #009FE3;
+    font-size: 20px;
+}
+
+@media screen and (max-width: 700px) {
+    .contents-container {
+        padding: 25px 18px;
+    }
+
+    .contents-grid {
+        grid-template-columns: 1fr;
+    }
+}
+    
 /* PAPER INTRODUCTION */
 .paper-introduction {
     max-width: 1100px;
@@ -460,24 +542,35 @@ continuous monitoring to protect public health.</pre>
 
 <hr>
 
-<!table of contents>
-<table>
-<tr>
-<th><h3>Table of contents</h3></th>
-</tr>
-<tr>
-<td><a href="#Abstract">Abstract</a></td>
-</tr>
-<tr>
-<td><a href="#Introduction">Introduction</a></td>
-</tr>
-<tr>
-<td><a href="#Analysis and discussion">Analysis and discussion</a></td>
-</tr>
-<tr>
-<td><a href="#References">References</a></td>
-</tr>
-</table>
+<div class="contents-container">
+<div class="contents-heading">
+    <span>IN THIS PAPER</span>
+    <h2>Table of Contents</h2>
+    <p>Explore the topics covered in this conference paper.</p>
+</div>
+<div class="contents-grid">
+    <a href="#Abstract" class="contents-item">
+        <span class="contents-number">01</span>
+        <span class="contents-name">Abstract</span>
+        <span class="contents-arrow">→</span>
+    </a>
+    <a href="#Introduction" class="contents-item">
+        <span class="contents-number">02</span>
+        <span class="contents-name">Introduction</span>
+        <span class="contents-arrow">→</span>
+    </a>
+    <a href="#Analysis and discussion" class="contents-item">
+        <span class="contents-number">03</span>
+        <span class="contents-name">Analysis & Discussion</span>
+        <span class="contents-arrow">→</span>
+    </a>
+    <a href="#References" class="contents-item">
+        <span class="contents-number">04</span>
+        <span class="contents-name">References</span>
+        <span class="contents-arrow">→</span>
+    </a>
+</div>
+  
 <hr>
 <h3 id="Introduction">Introduction</h3>
 
