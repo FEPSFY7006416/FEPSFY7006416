@@ -604,7 +604,9 @@ button:hover {
 </style>
 
   <body style="background-color:#FFFFFF;margin-left:50px;">
-<div class="paper-introduction">
+<div id="article-content">
+    <div class="paper-introduction">
+
 
     <h2>Conference Paper</h2>
 
@@ -841,9 +843,28 @@ treatment.
 Chemical engineers also work to improve the sustainability of water treatment. This includes reducing energy consumption, minimising chemical use, managing treatment waste and improving the efficiency of filtration and 
 purification technologies. By developing and optimising these processes, chemical engineers contribute to the reliable supply of safe drinking water while reducing environmental and operational costs (Institution of Chemical Engineers, n.d.).
 </p>
-<p id="wordcount"></p>
 
+  <div id="wordcount" style="
+
+    max-width: 1050px;
+
+    margin: 35px auto;
+
+    padding: 18px 25px;
+
+    background: #f4f8fb;
+
+    border-left: 5px solid #009FE3;
+
+    color: #183b56;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+">
 <hr>
+</div>
 </div>
 <li id="ref1">
 
@@ -953,7 +974,20 @@ try {
 
     alert("Verification failed. Please try again.");
 }
+function countWords() {
 
+    const article = document.getElementById("article-content");
+
+    const text = article.innerText;
+
+    const words = text.trim().split(/\s+/).filter(word => word.length > 0);
+
+    document.getElementById("wordcount").innerText =
+
+        "Article Word Count: " + words.length;
+
+}
+  
 // Initial load to display the time on page load
 window.onload = function() {
     getLastUpdatedTime();
